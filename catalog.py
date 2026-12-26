@@ -1,6 +1,7 @@
 """Turn Open Food Facts catalog records into a barcode-level CSV and field audit."""
 
 import csv
+from validation import audit, compare, details
 import re
 from collections.abc import Iterable
 from pathlib import Path
@@ -117,36 +118,28 @@ def build(pages: Iterable[dict]) -> list[dict[str, str]]:
     return list(products.values())
 
 
-def audit(rows: list[dict]) -> list[dict]:
-    report = []
-    total = len(rows)
-    for key in rows[0]:
-        values = [row[key].strip() for row in rows if row[key].strip()]
-        unknown = sum("unknown" in v.lower() for v in values) if key.endswith("_status") else 0
-        report.append({
-            "column": key,
-            "total_records": str(total),
-            "non_null": str(len(values)),
-            "missing": str(total - len(values)),
-            "explicit_unknown": str(unknown),
-            "completeness_pct": f"{100 * (len(values) - unknown) / total:.2f}",
-        })
-    return report
+def tables(rows, pages):
+    yield PRODUCTS, rows
+    yield QUALITY, audit(rows)
+    if pages is not None:
+        checks = details(rows, pages)
+        yield "product_checks.csv", checks
+        yield "coverage_comparison.csv", compare(checks)
 
 
-def export(directory: Path, rows: list[dict]) -> None:
+def export(directory: Path, rows: list[dict], pages=None) -> None:
     directory.mkdir(parents=True, exist_ok=True)
-    for name, records in [(PRODUCTS, rows), (QUALITY, audit(rows))]:
+    for name, records in tables(rows, pages):
         with (directory / name).open("x", encoding="utf-8-sig", newline="") as stream:
             writer = csv.DictWriter(stream, fieldnames=list(records[0]))
             writer.writeheader()
             writer.writerows(records)
 
 
-def verify(rows: list[dict], directory: Path = PROCESSED) -> None:
-    for name, expected in [(PRODUCTS, rows), (QUALITY, audit(rows))]:
+def verify(rows: list[dict], directory: Path = PROCESSED, pages=None) -> None:
+    for name, expected in tables(rows, pages):
         with (directory / name).open(encoding="utf-8-sig", newline="") as stream:
             reader = csv.DictReader(stream)
             if reader.fieldnames != list(expected[0]) or list(reader) != expected:
                 raise ValueError(f"{name} differs from the saved pages. Run --rebuild to compare.")
-    print(f"Verified both CSVs and all {len(rows[0])} product columns.")
+    print(f"Verified CSVs and all {len(rows[0])} product columns.")

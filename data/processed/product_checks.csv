@@ -1,0 +1,480 @@
+﻿barcode,source_page,occurrences,gtin_check,name_origin,brand_origin,brand_key,pack_origin,pack_value,pack_unit,pack_check,nutrition_check,category_hint,has_score,has_name_brand_pack,all_four
+6297000611020,1,1,check_digit_ok,parsed,missing,,inferred,500,ml,metric,no_flag,Waters,1,0,0
+6291100850044,1,1,check_digit_ok,parsed,missing,,inferred,500,ml,metric,no_flag,Waters,1,0,0
+6291001000012,1,1,check_digit_ok,parsed,missing,,missing,,,missing,no_flag,Waters,1,0,0
+6291001000029,1,1,check_digit_ok,parsed,missing,,inferred,500,ml,metric,no_flag,Waters,1,0,0
+6291021210712,1,1,check_digit_ok,parsed,missing,,inferred,500,ml,metric,no_flag,Waters,1,0,0
+9501100014122,1,1,check_digit_ok,parsed,missing,,inferred,15,g,metric,no_flag,,1,0,0
+6291100850037,1,1,check_digit_ok,parsed,missing,,missing,,,missing,no_flag,Waters,1,0,0
+6297000611075,1,1,check_digit_ok,parsed,missing,,inferred,330,ml,metric,no_flag,,1,0,0
+6291100850068,1,1,check_digit_ok,parsed,missing,,inferred,1500,ml,metric,no_flag,Waters,1,0,0
+6297000611006,1,1,check_digit_ok,parsed,inferred,mai dubai,inferred,1500,ml,metric,no_flag,Waters,1,1,1
+6281007044417,1,1,check_digit_ok,parsed,inferred,almarai,missing,,,missing,no_flag,,0,0,0
+6291021210316,1,1,check_digit_ok,parsed,missing,,inferred,1500,ml,metric,no_values,Waters,1,0,0
+6291021210514,1,1,check_digit_ok,parsed,inferred,oasis,inferred,1500,ml,metric,no_flag,Waters,1,1,1
+5411188119753,1,1,check_digit_ok,parsed,inferred,alpro,inferred,1000,ml,metric,no_flag,,1,1,1
+6281007032261,1,1,check_digit_ok,parsed,missing,,inferred,1000,ml,metric,no_flag,,1,0,0
+6291044110358,1,1,check_digit_ok,parsed,missing,,inferred,200,ml,metric,no_flag,,0,0,0
+6291016114063,1,1,check_digit_ok,parsed,missing,,inferred,180,ml,metric,no_values,,0,0,0
+6281018131786,1,1,check_digit_ok,parsed,inferred,nada,missing,,,missing,no_flag,,1,0,0
+7622201747152,1,1,check_digit_ok,parsed,missing,,missing,,,missing,no_flag,,1,0,0
+8716200674942,1,1,check_digit_ok,parsed,missing,,inferred,170,g,metric,no_flag,,1,0,0
+6291016024027,1,1,check_digit_ok,parsed,inferred,lacnor,missing,,,missing,no_flag,,1,0,0
+5760466738040,1,1,check_digit_ok,parsed,missing,,inferred,500,g,metric,no_flag,,1,0,0
+54493704,1,1,check_digit_ok,parsed,missing,,missing,,,missing,no_flag,Waters,1,0,0
+9501100010223,1,2,check_digit_ok,parsed,inferred,emirates pofaki,missing,,,missing,no_flag,,1,0,0
+6281007120401,1,1,check_digit_ok,parsed,inferred,almarai,inferred,2000,ml,metric,no_flag,,1,1,1
+6281018154549,1,1,check_digit_ok,parsed,inferred,nada,inferred,320,ml,metric,no_flag,,0,1,0
+0012000800085,1,1,check_digit_ok,parsed,inferred,cola,missing,,,missing,no_flag,Sodas,0,0,0
+6291100300013,1,1,check_digit_ok,parsed,missing,,missing,,,missing,no_flag,Waters,0,0,0
+6291107773643,1,2,check_digit_ok,parsed,inferred,organic larder,inferred,5,g,metric,no_values,,0,1,0
+6281018130246,1,1,check_digit_ok,parsed,inferred,nada,missing,,,missing,no_flag,,0,0,0
+4023300850300,1,2,check_digit_ok,parsed,missing,,missing,,,missing,no_flag,,0,0,0
+6291001000913,1,1,check_digit_ok,parsed,inferred,masafi,inferred,200,ml,metric,no_values,Waters,1,1,1
+87158304,1,1,check_digit_ok,parsed,missing,,missing,,,missing,no_flag,,0,0,0
+5053827185806,1,1,check_digit_ok,parsed,inferred,kellogg's,missing,,,missing,no_flag,,1,0,0
+9501100014627,1,2,check_digit_ok,parsed,inferred,al jufair food,missing,,,missing,no_flag,,1,0,0
+6291021212723,1,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+5000396014877,1,1,check_digit_ok,parsed,inferred,mcvities,inferred,200,g,metric,no_flag,,1,1,1
+7622201765286,1,1,check_digit_ok,parsed,missing,,inferred,36.8,g,metric,no_flag,,1,0,0
+5449000060303,1,1,check_digit_ok,parsed,inferred,schweppes,inferred,300,ml,metric,no_flag,Sodas,1,1,1
+6291021210217,1,1,check_digit_ok,parsed,missing,,missing,,,missing,no_flag,,1,0,0
+0087034040028,1,2,check_digit_ok,parsed,inferred,excellence,missing,,,missing,no_values,,0,0,0
+6291106450019,1,1,check_digit_ok,parsed,inferred,yaumi,inferred,,,review,no_flag,,1,1,1
+0717273508620,1,2,check_digit_ok,parsed,explicit_unknown,,inferred,454,g,metric,no_flag,,1,0,0
+6291100930517,1,1,check_digit_ok,parsed,inferred,barakat,missing,,,missing,no_flag,,0,0,0
+6299200035811,1,1,check_digit_ok,parsed,inferred,the cottage loaf,inferred,600,g,metric,no_flag,,1,1,1
+6291056001002,1,1,check_digit_ok,parsed,missing,,missing,,,missing,no_flag,,0,0,0
+6281048107218,1,1,check_digit_ok,parsed,missing,,inferred,,,review,no_values,,0,0,0
+6291031020837,1,1,check_digit_ok,missing,missing,,missing,,,missing,no_values,,0,0,0
+6298044072839,1,1,check_digit_ok,missing,missing,,missing,,,missing,no_values,,0,0,0
+0012000014338,1,1,check_digit_ok,parsed,inferred,aquafina,inferred,500,ml,metric,no_flag,Waters,1,1,1
+6281007033565,2,1,check_digit_ok,parsed,missing,,inferred,1000,ml,metric,no_flag,,1,0,0
+6291030200025,2,1,check_digit_ok,parsed,missing,,missing,,,missing,no_flag,,1,0,0
+6281018143741,2,2,check_digit_ok,parsed,missing,,inferred,330,ml,metric,no_flag,,1,0,0
+5711953110931,2,1,check_digit_ok,parsed,missing,,missing,,,missing,no_flag,,1,0,0
+6291108220429,2,1,check_digit_ok,parsed,inferred,organic larder,missing,,,missing,no_flag,,0,0,0
+6291056060504,2,1,check_digit_ok,parsed,inferred,al ain farms,inferred,170,g,metric,no_flag,,1,1,1
+6291016114032,2,1,check_digit_ok,parsed,missing,,missing,,,missing,no_flag,,1,0,0
+6291107347714,2,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,Waters,1,0,0
+9300677002446,2,1,check_digit_ok,parsed,inferred,capilano,inferred,340,g,metric,no_flag,,1,1,1
+8032793344186,2,1,check_digit_ok,parsed,inferred,pomì,inferred,200,g,metric,no_flag,,1,1,1
+0012000059490,2,1,check_digit_ok,parsed,inferred,lipton,missing,,,missing,no_flag,,0,0,0
+6297001135372,2,1,check_digit_ok,parsed,inferred,hayatna,missing,,,missing,no_flag,,1,0,0
+6281036110206,2,1,check_digit_ok,parsed,missing,,missing,,,missing,no_flag,,1,0,0
+6297001135037,2,1,check_digit_ok,parsed,inferred,hayatuna milk,missing,,,missing,no_flag,,1,0,0
+6291044444910,2,1,check_digit_ok,parsed,inferred,safa,inferred,200,ml,metric,no_flag,,1,1,1
+7340001805628,2,1,check_digit_ok,parsed,inferred,baked,inferred,55,g,metric,no_values,,0,1,0
+6215000143334,2,1,check_digit_ok,missing,missing,,missing,,,missing,no_values,,0,0,0
+7640110709825,2,1,check_digit_ok,parsed,inferred,canterel,inferred,100,g,metric,no_values,,1,1,1
+6291009125083,2,1,check_digit_ok,missing,missing,,missing,,,missing,no_values,,0,0,0
+29628858,2,1,check_digit_ok,parsed,inferred,spinneysfood,inferred,250,g,metric,no_values,,1,1,1
+6299200045483,2,1,check_digit_ok,parsed,missing,,missing,,,missing,no_flag,,0,0,0
+6299200056380,2,1,check_digit_ok,missing,missing,,missing,,,missing,no_values,,0,0,0
+6299200047777,2,1,check_digit_ok,parsed,inferred,natura,missing,,,missing,no_flag,,1,0,0
+0850042227046,2,1,check_digit_ok,missing,missing,,missing,,,missing,no_values,,0,0,0
+6299200024976,2,1,check_digit_ok,missing,missing,,missing,,,missing,no_values,,0,0,0
+6281100081029,2,1,check_digit_ok,parsed,inferred,lustine,inferred,,,review,no_flag,,1,1,1
+6291056068012,2,1,check_digit_ok,parsed,missing,,missing,,,missing,no_flag,,1,0,0
+6281018143949,2,2,check_digit_ok,parsed,missing,,inferred,330,ml,metric,no_flag,,1,0,0
+6298044072754,2,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+54007673,2,1,check_digit_ok,parsed,missing,,inferred,290,ml,metric,no_values,,0,0,0
+6291007902181,2,1,check_digit_ok,parsed,inferred,britannia,inferred,200,g,metric,no_flag,,1,1,1
+6281036287106,2,1,check_digit_ok,parsed,inferred,sunbites,missing,,,missing,no_flag,,1,0,0
+7613036438100,2,2,check_digit_ok,parsed,inferred,nestlé,inferred,40,g,metric,no_flag,,1,1,1
+6291104285682,2,1,check_digit_ok,parsed,inferred,organic source,missing,,,missing,no_flag,,1,0,0
+6291108292341,2,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+6291003058110,2,1,check_digit_ok,parsed,missing,,missing,,,missing,no_flag,,1,0,0
+6281007040235,2,2,check_digit_ok,parsed,inferred,almarai,missing,,,missing,no_flag,,1,0,0
+6291030930045,2,2,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+6297000125046,2,1,check_digit_ok,parsed,missing,,missing,,,missing,no_flag,Waters,1,0,0
+6291056001217,2,1,check_digit_ok,missing,missing,,missing,,,missing,no_values,,0,0,0
+6291010900952,2,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,Waters,0,0,0
+7622201746667,2,1,check_digit_ok,parsed,inferred,belvita,inferred,56,g,metric,no_flag,,0,1,0
+5449000060310,2,1,check_digit_ok,parsed,inferred,schweppes,inferred,300,ml,metric,no_values,Waters,0,1,0
+6281022118063,2,1,check_digit_ok,parsed,inferred,activia,inferred,180,ml,metric,no_flag,,1,1,1
+7891000315606,2,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+6291104284838,2,1,check_digit_ok,parsed,inferred,organic larder,inferred,67,g,metric,no_values,,1,1,1
+6291031000136,2,1,check_digit_ok,parsed,missing,,inferred,2000,ml,metric,no_flag,,1,0,0
+6291107613406,2,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+0859795006304,2,1,check_digit_ok,parsed,missing,,inferred,1,g,metric,no_values,,0,0,0
+2062629775897,2,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+6291031010104,3,1,check_digit_ok,parsed,inferred,marmum,missing,,,missing,no_flag,,1,0,0
+6291107559261,3,1,check_digit_ok,parsed,inferred,earth goods,inferred,220,g,metric,no_flag,,1,1,1
+6291056002276,3,1,check_digit_ok,parsed,inferred,al ain farms,missing,,,missing,no_flag,,0,0,0
+6299200032957,3,2,check_digit_ok,parsed,inferred,freshlypick,missing,,,missing,no_flag,,1,0,0
+6291030201022,3,1,check_digit_ok,parsed,missing,,inferred,100,ml,metric,no_values,,1,0,0
+4901515118968,3,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+6291056200504,3,1,check_digit_ok,parsed,missing,,missing,,,missing,no_flag,,0,0,0
+6281022118209,3,1,check_digit_ok,parsed,inferred,activia,missing,,,missing,no_flag,,1,0,0
+6299200002899,3,1,check_digit_ok,parsed,inferred,ama,inferred,350,ml,metric,no_values,,1,1,1
+6291016223024,3,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+0784927285381,3,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,1,0,0
+0733603094083,3,1,check_digit_ok,parsed,missing,,missing,,,missing,no_flag,,1,0,0
+0012000058837,3,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+6299200000048,3,1,check_digit_ok,parsed,missing,,missing,,,missing,no_flag,,0,0,0
+0859795006595,3,2,check_digit_ok,parsed,inferred,sunshine nutrition,inferred,90,g,metric,no_values,,0,1,0
+6291031003328,3,1,check_digit_ok,parsed,missing,,missing,,,missing,no_flag,,1,0,0
+6298044001259,3,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,Waters,1,0,0
+6291100264414,3,1,check_digit_ok,missing,missing,,missing,,,missing,no_values,Waters,1,0,0
+0012000800337,3,1,check_digit_ok,parsed,missing,,inferred,1500,ml,metric,no_values,Sodas,0,0,0
+6291106450002,3,1,check_digit_ok,parsed,inferred,yaum,inferred,550,g,metric,no_flag,,1,1,1
+5740900401969,3,1,check_digit_ok,parsed,missing,,inferred,200,ml,metric,no_flag,,0,0,0
+8906133404475,3,1,check_digit_ok,missing,missing,,missing,,,missing,no_values,,0,0,0
+6260418702420,3,1,check_digit_ok,parsed,inferred,nestlé,inferred,400,g,metric,no_values,,0,1,0
+6291014101546,3,1,check_digit_ok,parsed,inferred,best,missing,,,missing,no_values,,0,0,0
+5711953000782,3,1,check_digit_ok,parsed,inferred,puck,inferred,108,g,metric,no_flag,,1,1,1
+0753950000872,3,1,check_digit_ok,parsed,missing,,inferred,,,review,no_flag,,0,0,0
+6291001014729,3,1,check_digit_ok,parsed,missing,,inferred,500,ml,metric,no_flag,Waters,1,0,0
+5000167023985,3,1,check_digit_ok,parsed,inferred,reckitt benckiser,inferred,,,review,no_flag,,1,1,1
+6281007046466,3,1,check_digit_ok,parsed,inferred,almarai,inferred,150,g,metric,no_flag,,1,1,1
+6281024110089,3,1,check_digit_ok,parsed,inferred,president,missing,,,missing,no_flag,,1,0,0
+6281007039581,3,1,check_digit_ok,parsed,missing,,inferred,180,ml,metric,no_flag,,1,0,0
+6291014101539,3,2,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,1,0,0
+4000139112014,3,1,check_digit_ok,parsed,missing,,missing,,,missing,no_flag,,0,0,0
+6281034900366,3,1,check_digit_ok,parsed,missing,,missing,,,missing,no_flag,,0,0,0
+8697430822283,3,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+6297000038001,3,1,check_digit_ok,parsed,inferred,modern food,missing,,,missing,no_flag,,1,0,0
+6291031020202,3,1,check_digit_ok,parsed,missing,,missing,,,missing,no_flag,,0,0,0
+6281022119145,3,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+6291104284142,3,1,check_digit_ok,parsed,missing,,missing,,,missing,no_flag,,1,0,0
+0070221008703,3,1,check_digit_ok,parsed,inferred,trident,inferred,,,review,no_flag,,0,1,0
+6298044076523,3,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,Waters,0,0,0
+6291031032236,3,1,check_digit_ok,parsed,missing,,missing,,,missing,no_flag,,0,0,0
+6281100084051,3,1,check_digit_ok,parsed,missing,,missing,,,missing,no_flag,,1,0,0
+6291100931514,3,2,check_digit_ok,parsed,inferred,barakat,missing,,,missing,no_flag,,0,0,0
+6291100930531,3,1,check_digit_ok,parsed,inferred,barakat,inferred,350,ml,metric,no_values,,1,1,1
+6281007064880,3,2,check_digit_ok,parsed,inferred,almarai,inferred,,,review,no_values,,0,1,0
+8717496043122,3,1,check_digit_ok,parsed,inferred,driscoll's,inferred,125,g,metric,no_flag,Fresh fruits,1,1,1
+8410076901156,3,1,check_digit_ok,parsed,missing,,missing,,,missing,no_flag,,0,0,0
+8888011050052,3,1,check_digit_ok,parsed,inferred,cbc,inferred,680,g,metric,no_values,,0,1,0
+5060088708873,3,1,check_digit_ok,parsed,inferred,nākd,missing,,,missing,no_flag,,0,0,0
+5021638001059,4,1,check_digit_ok,parsed,missing,,missing,,,missing,no_flag,,1,0,0
+6203011060436,4,1,check_digit_ok,parsed,inferred,azam,inferred,300,ml,metric,no_values,,0,1,0
+5059319024882,4,1,check_digit_ok,parsed,inferred,kellogg's,inferred,330,g,metric,no_flag,,1,1,1
+3337875791885,4,1,check_digit_ok,missing,missing,,missing,,,missing,no_values,,0,0,0
+5000169605141,4,1,check_digit_ok,parsed,inferred,waitrose,inferred,600,g,metric,no_flag,,1,1,1
+7613287470041,4,1,check_digit_ok,parsed,inferred,nestlé,missing,,,missing,no_values,,0,0,0
+6291109600381,4,1,check_digit_ok,parsed,inferred,up,inferred,330,ml,metric,no_flag,Sodas,1,1,1
+5011025045001,4,1,check_digit_ok,parsed,missing,,inferred,250,g,metric,no_values,,0,0,0
+8720608632756,4,1,check_digit_ok,parsed,inferred,lipton,missing,,,missing,no_values,,0,0,0
+6111246421598,4,1,check_digit_ok,missing,missing,,missing,,,missing,no_values,,0,0,0
+6932511228090,4,1,check_digit_ok,missing,missing,,missing,,,missing,no_values,,0,0,0
+3499320012362,4,1,check_digit_ok,missing,missing,,missing,,,missing,no_values,,0,0,0
+5000159031103,4,1,check_digit_ok,parsed,missing,,inferred,175,g,metric,no_flag,,0,0,0
+8801069417387,4,1,check_digit_ok,parsed,missing,,inferred,240,ml,metric,no_values,,1,0,0
+5060337220118,4,1,check_digit_ok,parsed,inferred,biotiful,inferred,250,ml,metric,no_flag,,1,1,1
+3178041335638,4,1,check_digit_ok,missing,missing,,missing,,,missing,no_values,,0,0,0
+5000169042816,4,1,check_digit_ok,parsed,inferred,waitrose,inferred,95,g,metric,no_flag,,1,1,1
+6281007061278,4,1,check_digit_ok,parsed,inferred,almarai,inferred,400,ml,metric,no_values,,1,1,1
+3838977031331,4,1,check_digit_ok,parsed,missing,,missing,,,missing,no_flag,,0,0,0
+8801069417400,4,1,check_digit_ok,parsed,missing,,inferred,240,ml,metric,no_values,,0,0,0
+3451790175527,4,1,check_digit_ok,parsed,inferred,marquis,inferred,200,g,metric,no_flag,,1,1,1
+6291003088209,4,1,check_digit_ok,parsed,inferred,tiffany,inferred,,,review,no_values,,0,1,0
+6297000611174,4,1,check_digit_ok,parsed,missing,,missing,,,missing,no_flag,Waters,1,0,0
+3451790196577,4,1,check_digit_ok,parsed,inferred,elle & vire,inferred,500,ml,metric,no_flag,,1,1,1
+8714800017473,4,1,check_digit_ok,parsed,missing,,inferred,330,ml,metric,no_flag,,1,0,0
+5285000910220,4,1,check_digit_ok,parsed,missing,,inferred,250,g,metric,no_flag,,0,0,0
+8901207005671,4,1,check_digit_ok,parsed,missing,,inferred,900,g,metric,no_values,,0,0,0
+3451790019739,4,1,check_digit_ok,parsed,missing,,inferred,,,review,no_flag,,1,0,0
+8001841937243,4,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+8714800027878,4,1,check_digit_ok,parsed,missing,,inferred,330,ml,metric,no_flag,,1,0,0
+07178214,4,1,check_digit_ok,missing,missing,,missing,,,missing,no_values,,0,0,0
+5000169162132,4,1,check_digit_ok,parsed,inferred,waitrose,inferred,500,g,metric,no_flag,,1,1,1
+5011835101232,4,1,check_digit_ok,parsed,inferred,whole earth,inferred,227,g,metric,no_flag,,1,1,1
+6281007062732,4,1,check_digit_ok,parsed,inferred,المراعي,inferred,400,ml,metric,no_flag,,1,1,1
+6291003012556,4,1,check_digit_ok,parsed,inferred,tiffany,inferred,,,review,no_values,,0,1,0
+5017007601302,4,1,check_digit_ok,missing,missing,,missing,,,missing,no_values,,0,0,0
+6970760999491,4,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+8076809519960,4,1,check_digit_ok,parsed,inferred,barilla,inferred,500,g,metric,no_flag,,0,1,0
+8714800017602,4,1,check_digit_ok,parsed,missing,,inferred,500,ml,metric,no_flag,,1,0,0
+4820005195848,4,1,check_digit_ok,parsed,missing,,inferred,100,g,metric,no_flag,,1,0,0
+8850124024725,4,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+5000169122556,4,1,check_digit_ok,parsed,inferred,essential waitrose,missing,,,missing,no_flag,,1,0,0
+5949084018363,4,1,check_digit_ok,parsed,missing,,inferred,500,g,metric,no_values,,0,0,0
+5010029214420,4,1,check_digit_ok,parsed,inferred,weetabix,inferred,95,g,metric,no_flag,,1,1,1
+5449000034113,4,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+6281018146988,4,1,check_digit_ok,parsed,inferred,nada,inferred,160,g,metric,no_flag,,1,1,1
+2987027189285,4,1,check_digit_ok,parsed,inferred,fettarm,inferred,,,review,no_flag,,0,1,0
+6294017100059,4,1,check_digit_ok,parsed,inferred,maggi harira,inferred,110,g,metric,no_flag,,1,1,1
+4061458021609,5,1,check_digit_ok,parsed,inferred,aldi,inferred,125,g,metric,no_flag,,1,1,1
+3451790802515,5,1,check_digit_ok,parsed,inferred,elle & vire,inferred,232,ml,metric,no_flag,,1,1,1
+5449000031013,5,1,check_digit_ok,parsed,inferred,coca-cola company,inferred,300,ml,metric,no_flag,Sodas,0,1,0
+3178530417340,5,1,check_digit_ok,parsed,inferred,st michel,inferred,210,g,metric,no_flag,,1,1,1
+5206542008329,5,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+3451790802485,5,1,check_digit_ok,parsed,inferred,elle et vire,inferred,235,ml,metric,no_flag,,1,1,1
+6221007031703,5,1,check_digit_ok,parsed,inferred,nestlé,inferred,,,review,no_values,,1,1,1
+6291016011010,5,1,check_digit_ok,parsed,inferred,lacnor,missing,,,missing,no_flag,,1,0,0
+6291101135614,5,1,check_digit_ok,missing,missing,,missing,,,missing,no_values,,0,0,0
+6281036110305,5,1,check_digit_ok,parsed,inferred,lay's,inferred,14,g,metric,no_flag,,0,1,0
+4803925061141,5,1,check_digit_ok,parsed,missing,,inferred,500,ml,metric,no_flag,Energy drinks,1,0,0
+5449000181954,5,1,check_digit_ok,parsed,inferred,coke,missing,,,missing,no_flag,Sodas,1,0,0
+3451790887260,5,1,check_digit_ok,parsed,inferred,elle & vire,inferred,200,ml,metric,no_flag,,1,1,1
+5449000043382,5,1,check_digit_ok,parsed,inferred,coca cola,inferred,355,ml,metric,no_flag,Sodas,1,1,1
+6294003532987,5,1,check_digit_ok,parsed,missing,,missing,,,missing,no_flag,,1,0,0
+8886001038028,5,1,check_digit_ok,parsed,missing,,inferred,330,g,metric,no_values,,0,0,0
+3451790833199,5,1,check_digit_ok,parsed,inferred,elle&vire international,inferred,1000,ml,metric,no_flag,,1,1,1
+6281014110129,5,1,check_digit_ok,parsed,inferred,goody,inferred,520,g,metric,no_flag,,1,1,1
+3073781010725,5,1,check_digit_ok,parsed,missing,,inferred,200,g,metric,no_flag,,1,0,0
+0717273501560,5,1,check_digit_ok,parsed,missing,,inferred,340,g,metric,no_values,,0,0,0
+6291003000553,5,1,check_digit_ok,parsed,inferred,delights tifany,inferred,200,g,metric,no_values,,0,1,0
+8412700120100,5,1,check_digit_ok,parsed,missing,,inferred,200,ml,metric,no_flag,,1,0,0
+6363367732439,5,1,check_digit_ok,parsed,missing,,inferred,,,review,no_flag,,0,0,0
+3451791340412,5,1,check_digit_ok,parsed,inferred,elle & vire,inferred,1000,ml,metric,no_flag,,1,1,1
+6294001819226,5,1,check_digit_ok,parsed,missing,,inferred,25,g,metric,no_flag,,0,0,0
+8690632047911,5,1,check_digit_ok,parsed,inferred,nestlé,inferred,450,g,metric,no_flag,,0,1,0
+6281012033185,5,1,check_digit_ok,parsed,missing,,inferred,250,ml,metric,no_flag,,0,0,0
+3451791340399,5,1,check_digit_ok,parsed,inferred,elle & vire,inferred,1000,ml,metric,no_flag,,1,1,1
+3045320508581,5,1,check_digit_ok,parsed,inferred,bonne maman,missing,,,missing,no_values,,0,0,0
+3451791343444,5,1,check_digit_ok,parsed,inferred,elle & vire,inferred,1000,ml,metric,no_flag,,1,1,1
+3048431002696,5,1,check_digit_ok,parsed,missing,,inferred,500,ml,metric,no_values,Waters,1,0,0
+8714800014434,5,1,check_digit_ok,parsed,missing,,inferred,330,ml,metric,no_values,,0,0,0
+8410076900548,5,1,check_digit_ok,parsed,inferred,nature valley,missing,,,missing,no_flag,,0,0,0
+6111259349834,5,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+4009900543040,5,1,check_digit_ok,parsed,inferred,wrigley's,missing,,,missing,no_values,,0,0,0
+8714800050890,5,1,check_digit_ok,parsed,missing,,inferred,330,ml,metric,no_flag,,1,0,0
+6294017137109,5,1,check_digit_ok,parsed,inferred,maggi,missing,,,missing,no_values,,0,0,0
+6291009020036,5,1,check_digit_ok,parsed,inferred,diamond,inferred,400,g,metric,no_flag,,0,1,0
+9416050530915,5,1,check_digit_ok,parsed,inferred,mother earth,inferred,250,g,metric,no_values,,0,1,0
+8908001017121,5,1,check_digit_ok,parsed,inferred,cornitos,missing,,,missing,no_flag,,1,0,0
+8850227034133,5,1,check_digit_ok,parsed,missing,,missing,,,missing,no_flag,,0,0,0
+5060685660406,5,1,check_digit_ok,parsed,inferred,firetree,missing,,,missing,no_flag,,0,0,0
+5061013960366,5,1,check_digit_ok,parsed,inferred,bpn energy,inferred,500,ml,metric,no_flag,Energy drinks,1,1,1
+7622202827853,6,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+0305210536494,6,1,check_digit_ok,missing,missing,,missing,,,missing,no_values,,0,0,0
+3700870015377,6,1,check_digit_ok,parsed,inferred,maison lescure,inferred,200,g,metric,no_flag,,1,1,1
+0089686420654,6,1,check_digit_ok,parsed,inferred,indofood,inferred,340,ml,metric,no_flag,,1,1,1
+0733603092683,6,1,check_digit_ok,parsed,inferred,hunter's,missing,,,missing,no_values,,0,0,0
+0750515030299,6,1,check_digit_ok,parsed,inferred,m.y. san,missing,,,missing,no_flag,,1,0,0
+6281048103104,6,1,check_digit_ok,parsed,inferred,puck,missing,,,missing,review,,1,0,0
+9421905756006,6,1,check_digit_ok,parsed,inferred,all good,inferred,1000,ml,metric,no_values,,1,1,1
+6281036002013,6,1,check_digit_ok,parsed,missing,,missing,,,missing,no_flag,,1,0,0
+0744702477356,6,1,check_digit_ok,parsed,inferred,freakin' healthy,inferred,,,review,no_flag,,1,1,1
+6291021213119,6,1,check_digit_ok,parsed,inferred,blu,inferred,1000,ml,metric,no_values,Waters,0,1,0
+4760065709145,6,1,check_digit_ok,parsed,inferred,azərsun,missing,,,missing,no_flag,,0,0,0
+8936036022940,6,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+8427030007724,6,1,check_digit_ok,parsed,inferred,abbott,inferred,650,g,metric,no_values,,0,1,0
+8691216017450,6,1,check_digit_ok,parsed,inferred,haribo,inferred,160,g,metric,no_values,,0,1,0
+6281022118421,6,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+9555724000016,6,1,check_digit_ok,parsed,missing,,inferred,300,ml,metric,no_flag,Waters,0,0,0
+6299200005692,6,1,check_digit_ok,parsed,inferred,milba,missing,,,missing,no_flag,,1,0,0
+5063305003409,6,1,check_digit_ok,parsed,inferred,tea,missing,,,missing,no_values,,0,0,0
+4600680016740,6,1,check_digit_ok,parsed,inferred,nestle,missing,,,missing,no_values,,0,0,0
+0144584002255,6,1,check_digit_ok,missing,missing,,missing,,,missing,no_values,,0,0,0
+6281036003065,6,1,check_digit_ok,parsed,inferred,lay's,missing,,,missing,no_values,,0,0,0
+4823077638572,6,1,check_digit_ok,parsed,missing,,inferred,785,g,metric,no_flag,,1,0,0
+8998866804424,6,1,check_digit_ok,parsed,inferred,wingsfood,missing,,,missing,no_flag,,1,0,0
+4001860146316,6,1,check_digit_ok,parsed,inferred,laperva,inferred,90,g,metric,no_values,,0,1,0
+6223001367031,6,1,check_digit_ok,missing,missing,,missing,,,missing,no_values,Sodas,0,0,0
+6298044154061,6,1,check_digit_ok,parsed,missing,,missing,,,missing,no_flag,,1,0,0
+5285008740270,6,1,check_digit_ok,parsed,inferred,innocent sweets,inferred,40,g,metric,no_flag,,1,1,1
+5000112680805,6,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+4017602400035,6,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+4012970018844,6,1,check_digit_ok,parsed,inferred,burger,inferred,250,g,metric,no_flag,,0,1,0
+6291108423714,6,1,check_digit_ok,parsed,inferred,earth goods,inferred,450,g,metric,no_flag,,1,1,1
+8000300440423,6,1,check_digit_ok,parsed,inferred,kitkat,inferred,29,g,metric,no_flag,,1,1,1
+6281036028709,6,1,check_digit_ok,parsed,inferred,lay's,inferred,45,g,metric,no_values,,0,1,0
+6194017302401,6,1,check_digit_ok,parsed,inferred,loki,missing,,,missing,no_values,,0,0,0
+6291100850129,6,1,check_digit_ok,missing,missing,,missing,,,missing,no_values,,0,0,0
+5056000506474,6,1,check_digit_ok,parsed,inferred,kendamil,inferred,800,g,metric,no_values,,0,1,0
+6291107774305,6,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+8690131116316,6,1,check_digit_ok,missing,missing,,missing,,,missing,no_values,,0,0,0
+6291016007471,6,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+0717273501508,6,1,check_digit_ok,parsed,inferred,american garden,missing,,,missing,no_flag,,1,0,0
+8001060008403,6,1,check_digit_ok,parsed,inferred,saclà,inferred,,,review,no_flag,,1,1,1
+0089782016126,6,1,check_digit_ok,parsed,missing,,inferred,208,g,metric,no_flag,,1,0,0
+0089782000491,6,1,check_digit_ok,parsed,inferred,garden,inferred,,,review,no_flag,,1,1,1
+8888077105079,6,1,check_digit_ok,parsed,missing,,inferred,376,g,metric,no_values,,0,0,0
+0634158766404,6,1,check_digit_ok,parsed,inferred,bare naked foods,inferred,250,g,metric,no_values,,1,1,1
+4800016551840,6,1,check_digit_ok,parsed,inferred,nissin cup noodles,missing,,,missing,no_values,,0,0,0
+0016000721401,6,1,check_digit_ok,parsed,inferred,betty crocker,missing,,,missing,no_flag,,0,0,0
+6291100603244,7,1,check_digit_ok,parsed,inferred,eurocake,missing,,,missing,no_values,,0,0,0
+9501025156716,7,1,check_digit_ok,parsed,inferred,snackits,missing,,,missing,no_values,,0,0,0
+8690562003568,7,1,check_digit_ok,parsed,inferred,bifa,inferred,,,review,no_values,,0,1,0
+8594174360067,7,1,check_digit_ok,parsed,missing,,inferred,250,ml,metric,no_flag,Waters,0,0,0
+3254471007045,7,1,check_digit_ok,parsed,missing,,inferred,340,g,metric,no_values,,0,0,0
+6291028500014,7,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+0717273501126,7,1,check_digit_ok,parsed,inferred,american garden,inferred,,,review,no_values,,0,1,0
+3838977026894,7,1,check_digit_ok,parsed,missing,,inferred,100,g,metric,no_values,,0,0,0
+0728229823476,7,1,check_digit_ok,parsed,inferred,terra chips,missing,,,missing,no_values,,0,0,0
+8697471729244,7,1,check_digit_ok,parsed,missing,,inferred,150,g,metric,no_flag,,1,0,0
+8004030120433,7,1,check_digit_ok,parsed,inferred,rio mare,inferred,320,g,metric,no_values,,0,1,0
+0859795006373,7,1,check_digit_ok,parsed,inferred,muscle core nutrition,missing,,,missing,no_values,,0,0,0
+0744702476403,7,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+6271100040010,7,1,check_digit_ok,parsed,inferred,alrifai,inferred,180,g,metric,no_flag,,1,1,1
+1110000120536,7,1,check_digit_ok,parsed,inferred,modern bakery,inferred,180,g,metric,no_values,,0,1,0
+6297000778679,7,1,check_digit_ok,parsed,inferred,lactofree,inferred,150,g,metric,no_values,,0,1,0
+0089782018366,7,1,check_digit_ok,parsed,inferred,garden,inferred,210,g,metric,no_flag,,1,1,1
+6291016111062,7,1,check_digit_ok,parsed,missing,,inferred,1000,ml,metric,no_flag,,0,0,0
+8713621670003,7,1,check_digit_ok,parsed,inferred,daelmans banket b.v.,inferred,200,g,metric,no_values,,1,1,1
+4610046800012,7,1,check_digit_ok,parsed,inferred,карламанский молочный комбинат,inferred,370,g,metric,no_values,,0,1,0
+4890000097614,7,1,check_digit_ok,parsed,inferred,carrefour,missing,,,missing,no_values,,1,0,0
+8691216027312,7,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+6291030301043,7,1,check_digit_ok,parsed,inferred,al rawabi,missing,,,missing,no_values,,0,0,0
+6297000191065,7,1,check_digit_ok,parsed,inferred,crispo,missing,,,missing,no_flag,,0,0,0
+6291030004661,7,1,check_digit_ok,parsed,inferred,al rawabi,inferred,1500,ml,metric,no_flag,,0,1,0
+6291101130961,7,1,check_digit_ok,parsed,inferred,alokozay,inferred,50,g,metric,no_values,,0,1,0
+6291003123597,7,1,check_digit_ok,parsed,inferred,ragnar,missing,,,missing,no_values,,1,0,0
+0012000058806,7,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+6291003054297,7,1,check_digit_ok,parsed,inferred,hayath,inferred,500,g,metric,no_flag,,1,1,1
+0733603096964,7,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+4890000033872,7,1,check_digit_ok,parsed,inferred,carrefour,missing,,,missing,no_values,,0,0,0
+6291011003751,7,1,check_digit_ok,parsed,inferred,راجا,missing,,,missing,no_values,,0,0,0
+6291030004500,7,1,check_digit_ok,parsed,inferred,al rawabi,missing,,,missing,no_values,,0,0,0
+6291003016981,7,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+8906015720020,7,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,1,0,0
+6290340041502,7,1,check_digit_ok,parsed,inferred,kitco,missing,,,missing,no_flag,,1,0,0
+6291016004128,7,1,check_digit_ok,parsed,inferred,melco cool,missing,,,missing,no_values,,0,0,0
+6297000827025,7,1,check_digit_ok,parsed,inferred,essentially,missing,,,missing,no_values,,0,0,0
+6281011135293,7,1,check_digit_ok,parsed,missing,,inferred,750,ml,metric,no_values,,0,0,0
+6297000431123,7,1,check_digit_ok,parsed,inferred,lord caffe,inferred,250,g,metric,no_values,,0,1,0
+6294017106020,7,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+1110000880102,7,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+5013531998536,7,1,check_digit_ok,parsed,inferred,natco,inferred,400,g,metric,no_values,,0,1,0
+8906002660728,7,1,check_digit_ok,parsed,inferred,klf,inferred,1000,ml,metric,no_values,,0,1,0
+6925425474363,7,1,check_digit_ok,parsed,missing,,inferred,90,g,metric,no_values,,0,0,0
+3605970364816,7,1,check_digit_ok,parsed,inferred,kiehl's,missing,,,missing,no_values,,0,0,0
+0012000800290,7,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+0717273501942,8,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+0658010118453,8,1,check_digit_ok,parsed,inferred,garden of life,inferred,,,review,no_values,,0,1,0
+3560071294564,8,1,check_digit_ok,parsed,inferred,carrefour,missing,,,missing,no_values,,0,0,0
+6291003020261,8,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+8886472105984,8,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+6297001558041,8,1,check_digit_ok,parsed,inferred,keto real,inferred,120,g,metric,no_values,,1,1,1
+6294017121603,8,1,check_digit_ok,parsed,missing,,missing,,,missing,no_flag,,1,0,0
+6281025000099,8,1,check_digit_ok,parsed,missing,,inferred,80,g,metric,no_values,,0,0,0
+6297000431116,8,1,check_digit_ok,parsed,inferred,lord caffe,inferred,250,g,metric,no_values,,0,1,0
+6298044074086,8,1,check_digit_ok,parsed,inferred,family harvest,missing,,,missing,no_flag,,1,0,0
+42295495,8,1,check_digit_ok,parsed,inferred,dextro energy,missing,,,missing,no_values,,0,0,0
+6291028960016,8,1,check_digit_ok,parsed,inferred,nfi,missing,,,missing,no_values,,0,0,0
+8690504159032,8,1,check_digit_ok,parsed,missing,,inferred,35,g,metric,no_values,,0,0,0
+6291038222029,8,1,check_digit_ok,parsed,inferred,al rawdah,missing,,,missing,no_values,,0,0,0
+8901200200127,8,1,check_digit_ok,parsed,inferred,coconut hair oil,inferred,300,ml,metric,no_values,,0,1,0
+6291079225058,8,1,check_digit_ok,parsed,missing,,inferred,450,g,metric,no_values,,0,0,0
+4903333251216,8,1,check_digit_ok,parsed,inferred,lotte,inferred,,,review,no_flag,,0,1,0
+4901005512696,8,1,check_digit_ok,parsed,missing,,inferred,54,g,metric,no_values,,1,0,0
+6299200051569,8,1,check_digit_ok,parsed,inferred,deep blue,missing,,,missing,no_values,,0,0,0
+0629118510067,8,1,check_digit_ok,parsed,inferred,greenhouse,missing,,,missing,no_values,,0,0,0
+0032894015976,8,1,check_digit_ok,parsed,inferred,california garde,inferred,450,g,metric,no_values,,0,1,0
+6298044151794,8,1,check_digit_ok,parsed,inferred,freelife,missing,,,missing,no_values,,0,0,0
+6294017120897,8,1,check_digit_ok,parsed,missing,,inferred,,,review,no_values,,0,0,0
+5000159548830,8,1,check_digit_ok,parsed,missing,,inferred,30,g,metric,no_values,,0,0,0
+5021254909777,8,1,check_digit_ok,parsed,inferred,minstrel,missing,,,missing,no_values,,0,0,0
+6281006824157,8,2,check_digit_ok,parsed,inferred,knorr,missing,,,missing,no_flag,,1,0,0
+5566502180701,8,1,check_digit_ok,parsed,inferred,familia,missing,,,missing,no_values,,0,0,0
+6297000670461,8,2,check_digit_ok,parsed,inferred,balade farms,missing,,,missing,no_values,,0,0,0
+6291003157561,8,2,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+6291003039966,8,1,check_digit_ok,parsed,inferred,noor,inferred,236.5,g,metric,no_values,,0,1,0
+6291108422892,8,2,check_digit_ok,parsed,inferred,earths goods organic,missing,,,missing,no_values,,0,0,0
+6291069706413,8,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+9555432807747,8,1,check_digit_ok,parsed,inferred,nhf,inferred,,,review,no_values,,0,1,0
+0642434419203,8,1,check_digit_ok,parsed,inferred,original bagel,missing,,,missing,no_values,,0,0,0
+6291003020209,8,2,check_digit_ok,parsed,inferred,tiffany,inferred,85,g,metric,no_values,,0,1,0
+6291031000921,8,1,check_digit_ok,parsed,inferred,marmum,missing,,,missing,no_values,,0,0,0
+5285007490602,8,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,1,0,0
+0748485150048,8,1,check_digit_ok,parsed,inferred,aquacoco,missing,,,missing,no_values,,0,0,0
+6299200051200,8,1,check_digit_ok,parsed,inferred,d'pollo,missing,,,missing,no_values,,0,0,0
+6294017118351,8,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+6281036008695,8,1,check_digit_ok,parsed,missing,,inferred,210,g,metric,no_values,,0,0,0
+8684041306400,8,1,check_digit_ok,parsed,inferred,bite & more,missing,,,missing,no_flag,,1,0,0
+6291016005798,8,1,check_digit_ok,parsed,inferred,nfpc,missing,,,missing,no_flag,,1,0,0
+6291030005972,8,1,check_digit_ok,parsed,inferred,al rawabi,inferred,550,g,metric,no_values,,0,1,0
+6221033111233,8,1,check_digit_ok,parsed,missing,,inferred,200,g,metric,no_values,,0,0,0
+7340001806625,8,1,check_digit_ok,parsed,missing,,inferred,55,g,metric,no_flag,,0,0,0
+0032894010667,8,1,check_digit_ok,parsed,inferred,california garden,inferred,565,g,metric,no_flag,,1,1,1
+5283013318804,8,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+6297000805269,9,1,check_digit_ok,parsed,inferred,elmerro,inferred,750,ml,metric,no_values,,0,1,0
+6299200051576,9,1,check_digit_ok,parsed,inferred,deep blue,missing,,,missing,no_values,,0,0,0
+6319661110060,9,1,check_digit_ok,parsed,inferred,al qarya bakery,missing,,,missing,no_values,,0,0,0
+6271003052394,9,1,check_digit_ok,parsed,inferred,kuwait flour mills & bakeries co.,missing,,,missing,no_values,,0,0,0
+6297000778846,9,1,check_digit_ok,parsed,inferred,balade farms,missing,,,missing,no_values,,0,0,0
+8901058014723,9,1,check_digit_ok,parsed,missing,,inferred,190,g,metric,no_values,,0,0,0
+6298044154238,9,1,check_digit_ok,parsed,inferred,plaay,inferred,,,review,no_flag,,1,1,1
+0183838000593,9,1,check_digit_ok,parsed,inferred,st michel,missing,,,missing,no_values,,0,0,0
+5060326760724,9,1,check_digit_ok,parsed,inferred,indulge,inferred,20,g,metric,no_flag,,1,1,1
+5056555205440,9,1,check_digit_ok,parsed,inferred,applied nutrition,missing,,,missing,no_flag,,0,0,0
+7622202840852,9,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+6291100931538,9,1,check_digit_ok,parsed,missing,,missing,,,missing,no_flag,,1,0,0
+6290340541507,9,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+9556001325624,9,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+6291106183016,9,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+8851016006102,9,1,check_digit_ok,missing,missing,,missing,,,missing,no_values,,0,0,0
+6297001092071,9,1,check_digit_ok,missing,missing,,missing,,,missing,no_values,,0,0,0
+6191523802838,9,1,check_digit_ok,parsed,inferred,al jazira,missing,,,missing,no_values,,0,0,0
+4260424840132,9,1,check_digit_ok,missing,missing,,missing,,,missing,no_values,,0,0,0
+0769577805776,9,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+6291030202029,9,1,check_digit_ok,parsed,inferred,al rawabi,missing,,,missing,no_flag,,0,0,0
+6294017137079,9,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+2020000605287,9,1,check_digit_ok,missing,missing,,missing,,,missing,no_values,,0,0,0
+6298044049251,9,1,check_digit_ok,parsed,missing,,inferred,1000,ml,metric,no_values,Waters,0,0,0
+21620580010600005250411263,9,1,nonstandard,missing,missing,,missing,,,missing,no_values,,0,0,0
+6298044072808,9,1,check_digit_ok,parsed,inferred,zulal,inferred,1500,ml,metric,no_flag,Waters,1,1,1
+0781159882326,9,1,check_digit_ok,missing,missing,,missing,,,missing,no_values,,0,0,0
+6298044150001,9,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+5283007199532,9,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+29518630,9,1,check_digit_ok,missing,missing,,missing,,,missing,no_values,,0,0,0
+3119250520002,9,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+4607011260315,9,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+0251276279526,9,1,check_digit_ok,missing,missing,,missing,,,missing,no_values,,0,0,0
+8906125313143,9,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+6281022119152,9,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+6281022114263,9,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+6281022114249,9,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+6224011774345,9,1,check_digit_ok,missing,missing,,missing,,,missing,no_values,,0,0,0
+0667659453306,9,1,check_digit_ok,parsed,inferred,bath and body works,inferred,236,ml,metric,no_values,,0,1,0
+6291055013792,9,1,check_digit_ok,parsed,inferred,falcon,inferred,750,ml,metric,no_values,,0,1,0
+6294015119640,9,1,check_digit_ok,parsed,inferred,cosmo,missing,,,missing,no_values,,0,0,0
+6297000376639,9,1,check_digit_ok,parsed,inferred,quest,inferred,,,review,no_values,,0,1,0
+0762530303937,9,1,check_digit_ok,missing,missing,,missing,,,missing,no_values,,0,0,0
+0810134440265,9,1,check_digit_ok,missing,missing,,missing,,,missing,no_values,,0,0,0
+6975050244916,9,1,check_digit_ok,missing,missing,,missing,,,missing,no_values,,0,0,0
+6291104282278,9,1,check_digit_ok,parsed,missing,,inferred,200,ml,metric,no_values,,1,0,0
+0032894021397,9,1,check_digit_ok,parsed,inferred,california garden,inferred,170,g,metric,no_values,,0,1,0
+4001724007319,9,1,check_digit_ok,parsed,missing,,inferred,335,g,metric,no_values,,0,0,0
+6291029500068,9,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+0016229912857,9,1,check_digit_ok,parsed,inferred,foco,missing,,,missing,no_values,,1,0,0
+5711953103346,10,1,check_digit_ok,parsed,inferred,puck,inferred,,,review,no_values,,0,1,0
+5281009243086,10,1,check_digit_ok,parsed,inferred,castania,missing,,,missing,no_values,,1,0,0
+5711953044502,10,1,check_digit_ok,parsed,inferred,puck,missing,,,missing,no_values,,0,0,0
+6294017121313,10,1,check_digit_ok,parsed,missing,,inferred,375,g,metric,no_values,,0,0,0
+6290050425746,10,1,check_digit_ok,parsed,inferred,kelloyy’s,inferred,330,g,metric,no_values,,0,1,0
+6294017119952,10,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+6299200051545,10,1,check_digit_ok,parsed,inferred,milba,missing,,,missing,no_flag,,1,0,0
+8682983760007,10,1,check_digit_ok,parsed,inferred,nilky,missing,,,missing,no_flag,,0,0,0
+6291109982609,10,1,check_digit_ok,parsed,inferred,earth goods,missing,,,missing,no_flag,,1,0,0
+6291106894097,10,1,check_digit_ok,parsed,inferred,similar,missing,,,missing,no_values,,0,0,0
+6299200055055,10,1,check_digit_ok,parsed,inferred,milba,missing,,,missing,no_flag,,1,0,0
+7613287818737,10,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+6291107065021,10,1,check_digit_ok,parsed,inferred,barakat,missing,,,missing,no_values,,0,0,0
+22240927,10,1,check_digit_ok,parsed,inferred,spinneys food,missing,,,missing,no_values,,0,0,0
+6291079374459,10,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+6299200000185,10,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+4601916007709,10,1,check_digit_ok,parsed,inferred,fitstart,missing,,,missing,no_values,,0,0,0
+6281007053686,10,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+6298044072969,10,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+6281006821644,10,1,check_digit_ok,parsed,inferred,hellmann's,missing,,,missing,no_flag,,1,0,0
+29570201,10,1,check_digit_ok,parsed,inferred,fine foods,missing,,,missing,no_values,,0,0,0
+2062630005204,10,1,check_digit_ok,parsed,inferred,carrefour,missing,,,missing,no_values,,0,0,0
+5711953175992,10,1,check_digit_ok,parsed,inferred,galaxy,inferred,220,ml,metric,no_flag,,1,1,1
+0660457275484,10,1,check_digit_ok,parsed,inferred,soule soups,missing,,,missing,no_values,,0,0,0
+6298044154016,10,1,check_digit_ok,parsed,inferred,plaay,missing,,,missing,no_values,,0,0,0
+6298044003291,10,1,check_digit_ok,parsed,inferred,dubai,inferred,22,g,metric,no_values,,0,1,0
+6291031002574,10,1,check_digit_ok,parsed,inferred,marmum,missing,,,missing,no_values,,0,0,0
+6291100800094,10,1,check_digit_ok,parsed,inferred,al arz,missing,,,missing,no_values,,0,0,0
+7401065626243,10,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+6291108639153,10,1,check_digit_ok,parsed,inferred,jomara,inferred,200,g,metric,no_flag,,1,1,1
+0745604632119,10,1,check_digit_ok,parsed,inferred,meliha,missing,,,missing,no_values,,0,0,0
+6294003545604,10,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+6290361531624,10,1,check_digit_ok,parsed,inferred,hayatna,missing,,,missing,no_values,,0,0,0
+6291107774503,10,1,check_digit_ok,missing,missing,,missing,,,missing,no_values,,0,0,0
+3048860257131,10,1,check_digit_ok,parsed,inferred,scotti,inferred,210,g,metric,no_flag,,1,1,1
+29564620,10,1,check_digit_ok,parsed,inferred,spinneys,missing,,,missing,no_values,,0,0,0
+8964002516551,10,1,check_digit_ok,missing,missing,,missing,,,missing,no_values,,0,0,0
+6291100939633,10,1,check_digit_ok,parsed,inferred,barakat,inferred,125,g,metric,no_values,,0,1,0
+6291029100015,10,1,check_digit_ok,parsed,inferred,chtoora,missing,,,missing,no_values,,0,0,0
+6291058115356,10,1,check_digit_ok,parsed,missing,,inferred,150,g,metric,no_values,,0,0,0
+6299200045032,10,1,check_digit_ok,parsed,inferred,cipri,missing,,,missing,no_values,,0,0,0
+6291101134433,10,1,check_digit_ok,parsed,inferred,alokozay,missing,,,missing,no_values,,0,0,0
+6295151960455,10,1,check_digit_ok,parsed,inferred,meliha,missing,,,missing,no_values,,0,0,0
+0745604632164,10,1,check_digit_ok,parsed,missing,,missing,,,missing,no_values,,0,0,0
+6291044000505,10,1,check_digit_ok,parsed,inferred,safa,missing,,,missing,no_values,,0,0,0

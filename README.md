@@ -11,16 +11,20 @@ I built a product dataset from [Open Food Facts UAE](https://ae-en.openfoodfacts
 - Removed 21 duplicate listings by barcode, leaving **479 unique products across 22 fields**.
 - Inferred brands and pack sizes from listing titles, extracted nutrition data and measured missing or unknown values for each field.
 
-## Key finding
+## What can we compare?
 
-Of the 479 products, **136 (28.4%)** had a name, brand and pack size. Only **79 (16.5%)** also had a Nutri-Score. A pack size comparison can include 57 more products if it does not require a Nutri-Score.
+**182 of 479 products (38.0%)** had a Nutri-Score. Of the 135 with a name, inferred brand and pack size, **78 (16.3% of the catalog)** also had a score. The earlier count of 79 included one brand recorded as “Unknown”. The original CSV retains that text for traceability.
 
-## Data limitations
+![Field availability in the 479-product sample](docs/coverage.svg)
 
-Collection stopped when page 11 returned **HTTP 401 Unauthorized**. These findings cover only the first 10 catalog pages and may not represent the wider UAE retail market.
+## Limits of the sample
+
+Page 11 returned HTTP 401, so collection stopped after 10 pages. Score coverage varied from 66% on page 1 to 12% on page 9. Only 40 products carried a category hint. These records cannot establish how representative the scored subset is across categories or the UAE market.
 
 ## Project files
 
-[Product dataset](data/processed/uae_products_advanced.csv) · [Quality report](data/processed/quality_report.csv) · [Data dictionary](docs/data_dictionary.md) · [Collection notes](docs/method.md)
+[Products](data/processed/uae_products_advanced.csv) · [Field quality](data/processed/quality_report.csv) · [Product checks](data/processed/product_checks.csv) · [Coverage comparison](data/processed/coverage_comparison.csv)
+
+[Audit findings](docs/audit.md) · [Dictionary](docs/data_dictionary.md) · [Method and verification](docs/method.md)
 
 Data from Open Food Facts contributors, shared under [ODbL 1.0](DATA_LICENSE.md).

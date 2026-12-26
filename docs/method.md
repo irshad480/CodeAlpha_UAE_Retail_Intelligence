@@ -36,8 +36,19 @@ A rebuild from the original checkpoints retained all 479 barcodes in the origina
 
 The [test fixture](../tests/fixtures/catalog.html) contains one real product excerpt from the Arabic UAE catalog. It tests how the scraper finds embedded JSON. The published dataset uses only the ten English catalog checkpoints. Automated tests simulate HTTP errors and crawler restrictions locally.
 
-## Interpreting the snapshot
+## Reproduce the results
 
-The chart in the README counts non-empty values in each of four fields. The final bar counts the intersection of all four. Only 136 rows contain a name, brand and pack size together. Requiring a Nutri-Score reduces this to 79. Inspect the excluded records before drawing conclusions about product groups.
+From the project root with Python 3.13, run the following commands. Only dependency installation needs internet access.
 
-The catalog is community-maintained, and the sample follows page order. A product's presence in the UAE catalog does not establish its country of manufacture, current stock or commercial popularity.
+```bash
+python -m pip install -r requirements.txt
+python scraper.py
+python -m unittest discover -s tests -v
+python scraper.py --rebuild
+```
+
+The default command reconstructs the four CSVs in memory and compares headers, values and row order with the published files. The rebuild writes to a fresh timestamped folder under `runs/`. It never replaces the published snapshot. Keep barcodes as text during import.
+
+The optional `--live N` mode checks the site rules and saves checkpoints separately. It stops on a repeated set of page codes or an HTTP error. Checkpoints contain parsed records. The original HTML is unavailable for all ten English pages, so the offline tests verify transformation and consistency, with a separate HTML fixture for parsing. They cannot establish whether every live listing was captured.
+
+The coverage graphic describes this snapshot only. See [the audit](audit.md) for the definitions and sampling limits.

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 408" width="1040" height="408" role="img" aria-labelledby="title desc">
 <title id="title">UAE catalog field coverage</title>
-<desc id="desc">Of 479 unique barcodes, 442 have product names, 256 have inferred brands, 212 have inferred sizes and 182 have a Nutri-Score. Only 79 have all four.</desc>
+<desc id="desc">Of 479 unique barcodes, 442 have product names, 255 have inferred brands, 212 have inferred sizes and 182 have a Nutri-Score. Only 78 have all four.</desc>
 <rect width="1040" height="408" rx="16" fill="#112739"/>
 <g font-family="DejaVu Sans, sans-serif" fill="#F6FAFB">
 <text x="40" y="46" font-size="16" font-weight="bold" letter-spacing="2" fill="#74DFCC">UAE  /  CATALOG COVERAGE</text>
@@ -17,9 +17,9 @@
 <g font-size="21" transform="translate(0 204)">
 <text x="40" y="0" fill="#F6FAFB">Inferred brand</text>
 <rect x="280" y="-15" width="525" height="15" rx="4" fill="#2B465C"/>
-<rect x="280" y="-15" width="280.58" height="15" rx="4" fill="#74DFCC"/>
-<text x="875" text-anchor="end">256</text>
-<text x="998" text-anchor="end" font-weight="bold" fill="#74DFCC">53.4%</text></g>
+<rect x="280" y="-15" width="279.49" height="15" rx="4" fill="#74DFCC"/>
+<text x="875" text-anchor="end">255</text>
+<text x="998" text-anchor="end" font-weight="bold" fill="#74DFCC">53.2%</text></g>
 <g font-size="21" transform="translate(0 249)">
 <text x="40" y="0" fill="#F6FAFB">Inferred pack size</text>
 <rect x="280" y="-15" width="525" height="15" rx="4" fill="#2B465C"/>
@@ -35,7 +35,7 @@
 <g font-size="21" transform="translate(0 365)">
 <text x="40" y="0" fill="#FFD287">All four fields</text>
 <rect x="280" y="-15" width="525" height="15" rx="4" fill="#2B465C"/>
-<rect x="280" y="-15" width="86.59" height="15" rx="4" fill="#FFD287"/>
-<text x="875" text-anchor="end">79</text>
-<text x="998" text-anchor="end" font-weight="bold" fill="#FFD287">16.5%</text></g>
+<rect x="280" y="-15" width="85.49" height="15" rx="4" fill="#FFD287"/>
+<text x="875" text-anchor="end">78</text>
+<text x="998" text-anchor="end" font-weight="bold" fill="#FFD287">16.3%</text></g>
 </g></svg>

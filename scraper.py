@@ -36,6 +36,7 @@ def parse(html: str) -> list[dict]:
 
 def read_pages(folder: Path = RAW, count: int = PAGE_LIMIT):
     """Require consecutive, correctly sourced pages for a complete rebuild."""
+    seen = set()
     for number in range(1, count + 1):
         path = folder / f"page_{number:03}.json"
         page = json.loads(path.read_text(encoding="utf-8-sig"))
@@ -43,6 +44,10 @@ def read_pages(folder: Path = RAW, count: int = PAGE_LIMIT):
             raise ValueError(f"Unexpected source URL in {path.name}")
         if datetime.fromisoformat(page["scraped_at"]).tzinfo is None:
             raise ValueError(f"Missing time zone in {path.name}")
+        codes = frozenset(str(item.get("code")) for item in page["products"])
+        if codes in seen:
+            raise ValueError(f"Repeated page in {path.name}")
+        seen.add(codes)
         yield page
 
 
@@ -59,17 +64,25 @@ def collect(folder: Path, count: int) -> None:
     with requests.Session() as session:
         session.headers.update({"User-Agent": AGENT})
         policy = RobotFileParser()
-        policy.parse(fetch(session, BASE + "robots.txt").splitlines())
+        rules = fetch(session, BASE + "robots.txt")
+        if not re.search(r"(?im)^\s*user-agent\s*:", rules):
+            raise ValueError("Unrecognized robots.txt response")
+        policy.parse(rules.splitlines())
         delay = max(10, policy.crawl_delay(AGENT) or 0)
         rate = policy.request_rate(AGENT)
         if rate and rate.requests:
             delay = max(delay, rate.seconds / rate.requests)
+        seen = set()
         for number in range(1, count + 1):
             url = page_url(number)
             if not policy.can_fetch(AGENT, url):
                 raise ValueError(f"robots.txt disallows {url}. Collection stopped.")
             time.sleep(delay)
             records = parse(fetch(session, url))
+            codes = frozenset(str(item.get("code")) for item in records)
+            if codes in seen:
+                raise ValueError(f"Repeated page at {url}. Collection stopped.")
+            seen.add(codes)
             page = {
                 "source_url": url,
                 "scraped_at": datetime.now(timezone.utc).isoformat(),
@@ -89,7 +102,8 @@ def main() -> None:
     args = parser.parse_args()
     try:
         if not args.rebuild and args.live is None:
-            verify(build(read_pages()))
+            pages = list(read_pages())
+            verify(build(pages), pages=pages)
             return
         run = ROOT / "runs" / datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
         run.mkdir(parents=True, exist_ok=False)
@@ -99,8 +113,9 @@ def main() -> None:
             pages = read_pages(run / "raw", args.live)
         else:
             pages = read_pages()
-        export(run / "processed", build(pages))
-    except (OSError, ValueError, KeyError, TypeError, requests.RequestException) as error:
+        pages = list(pages)
+        export(run / "processed", build(pages), pages)
+    except (OSError, ValueError, KeyError, TypeError, AttributeError, requests.RequestException) as error:
         parser.exit(1, f"Stopped: {error}\n")
 
 

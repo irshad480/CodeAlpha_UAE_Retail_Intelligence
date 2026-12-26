@@ -31,8 +31,16 @@ The CSV uses UTF-8 with a byte order mark, comma delimiters and a header row. Ea
 
 ## How to read the quality report
 
-Each row describes one column. For every column, `non_null + missing = total_records`. The `explicit_unknown` count is a subset of non-empty status values. Completeness is `100 × (non_null − explicit_unknown) / total_records`, rounded to two decimal places.
+Each row describes one column. For every column, `non_null + missing = total_records`. The `explicit_unknown` count is a subset of non-empty values, including the brand placeholder. Completeness is `100 × (non_null − explicit_unknown) / total_records`, rounded to two decimal places.
 
 For example, all 479 records contain text for vegan status, but 389 say the status is unknown. The remaining 90 include tentative labels, so the 18.79% coverage measures available assessments. It does not measure the percentage of vegan products.
 
 Nutrient fields require explicit grams per 100 g. A qualitative rating alone, a missing quantity or a measurement per 100 ml leaves the cell blank. Product names, brands and pack sizes remain in the original language. Review inferred values before grouping brands or converting sizes.
+
+## Audit fields
+
+The six mutually exclusive counts in the quality report are `source` (including values decoded from source attributes), `parsed` (name segment), `inferred` (brand or quantity), `metadata` (collection context), `missing` (empty output) and `explicit_unknown` (placeholder). A blank can mean an unsupported format or insufficient information. Available values include inferences. Availability does not certify accuracy.
+
+Join product checks to products using the text barcode. The three origin columns apply the same rules to name, brand and pack. The brand key normalizes Unicode, spacing and case only. Occurrences count all appearances before deduplication. GTIN checks cover length and check digit only. Pack values and units are populated only for single positive metric quantities in grams or millilitres. Review other non-empty pack descriptions separately. Nutrition checks flag values outside 0–100 g per 100 g or saturated fat above total fat when both are present. A no-flag result can still have missing nutrients.
+
+Category hints come only from explicit Green-Score notes. Binary flags identify a score, the name/brand/pack combination and the four-field intersection. Each comparison dimension partitions the sample independently. Catalog, scored and all-four shares use their respective sample totals. Score coverage divides scored by catalog within a group. Group by first appearance for source page. Do not sum across dimensions.
