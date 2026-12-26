@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 408" width="1040" height="408" role="img" aria-labelledby="title desc">
+<title id="title">UAE catalog field coverage</title>
+<desc id="desc">Of 479 unique barcodes, 442 have product names, 256 have inferred brands, 212 have inferred sizes and 182 have a Nutri-Score. Only 79 have all four.</desc>
+<rect width="1040" height="408" rx="16" fill="#112739"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#F6FAFB">
+<text x="40" y="46" font-size="16" font-weight="bold" letter-spacing="2" fill="#74DFCC">UAE  /  CATALOG COVERAGE</text>
+<text x="998" y="46" font-size="17" text-anchor="end" fill="#C0D4E3">26 DEC 2026</text>
+<text x="40" y="93" font-size="30" font-weight="bold">Which fields are available?</text>
+<text x="998" y="91" font-size="19" text-anchor="end" fill="#C0D4E3">479 unique barcodes</text>
+<path d="M40 120 H1000 M40 321 H1000" stroke="#415667"/>
+<g font-size="21" transform="translate(0 159)">
+<text x="40" y="0" fill="#F6FAFB">Product name</text>
+<rect x="280" y="-15" width="525" height="15" rx="4" fill="#2B465C"/>
+<rect x="280" y="-15" width="484.45" height="15" rx="4" fill="#74DFCC"/>
+<text x="875" text-anchor="end">442</text>
+<text x="998" text-anchor="end" font-weight="bold" fill="#74DFCC">92.3%</text></g>
+<g font-size="21" transform="translate(0 204)">
+<text x="40" y="0" fill="#F6FAFB">Inferred brand</text>
+<rect x="280" y="-15" width="525" height="15" rx="4" fill="#2B465C"/>
+<rect x="280" y="-15" width="280.58" height="15" rx="4" fill="#74DFCC"/>
+<text x="875" text-anchor="end">256</text>
+<text x="998" text-anchor="end" font-weight="bold" fill="#74DFCC">53.4%</text></g>
+<g font-size="21" transform="translate(0 249)">
+<text x="40" y="0" fill="#F6FAFB">Inferred pack size</text>
+<rect x="280" y="-15" width="525" height="15" rx="4" fill="#2B465C"/>
+<rect x="280" y="-15" width="232.36" height="15" rx="4" fill="#74DFCC"/>
+<text x="875" text-anchor="end">212</text>
+<text x="998" text-anchor="end" font-weight="bold" fill="#74DFCC">44.3%</text></g>
+<g font-size="21" transform="translate(0 294)">
+<text x="40" y="0" fill="#F6FAFB">Nutri-Score</text>
+<rect x="280" y="-15" width="525" height="15" rx="4" fill="#2B465C"/>
+<rect x="280" y="-15" width="199.48" height="15" rx="4" fill="#74DFCC"/>
+<text x="875" text-anchor="end">182</text>
+<text x="998" text-anchor="end" font-weight="bold" fill="#74DFCC">38.0%</text></g>
+<g font-size="21" transform="translate(0 365)">
+<text x="40" y="0" fill="#FFD287">All four fields</text>
+<rect x="280" y="-15" width="525" height="15" rx="4" fill="#2B465C"/>
+<rect x="280" y="-15" width="86.59" height="15" rx="4" fill="#FFD287"/>
+<text x="875" text-anchor="end">79</text>
+<text x="998" text-anchor="end" font-weight="bold" fill="#FFD287">16.5%</text></g>
+</g></svg>

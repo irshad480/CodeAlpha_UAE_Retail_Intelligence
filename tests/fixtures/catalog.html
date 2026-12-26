@@ -1,0 +1,345 @@
+<!doctype html>
+<meta charset="utf-8">
+<!-- Open Food Facts UAE. One entry excerpted from the Arabic catalog for parser testing. -->
+<script>
+var products = [
+   {
+      "attribute_groups":[
+         {
+            "attributes":[
+               {
+                  "description":"",
+                  "description_short":"جودة غذائية سيئة",
+                  "grade":"e",
+                  "icon_url":"https://static.openfoodfacts.org/images/attributes/dist/nutriscore-e-new-en.svg",
+                  "id":"nutriscore",
+                  "match":8.77272727272727,
+                  "name":"Nutri-Score",
+                  "panel_id":"nutriscore_2023",
+                  "status":"known",
+                  "title":"Nutri-Score E"
+               },
+               {
+                  "description_short":"0.11 جم / 100 جم",
+                  "grade":"a",
+                  "icon_url":"https://static.openfoodfacts.org/images/attributes/dist/nutrient-level-salt-low.svg",
+                  "id":"low_salt",
+                  "match":92.6666666666667,
+                  "name":"ملح الطعام",
+                  "panel_id":"nutrient_level_salt",
+                  "status":"known",
+                  "title":"ملح الطعام في كمية قليلة"
+               },
+               {
+                  "description_short":"30.9 جم / 100 جم",
+                  "grade":"e",
+                  "icon_url":"https://static.openfoodfacts.org/images/attributes/dist/nutrient-level-fat-high.svg",
+                  "id":"low_fat",
+                  "match":9.1,
+                  "name":"الدهون",
+                  "panel_id":"nutrient_level_fat",
+                  "status":"known",
+                  "title":"الدهون في كمية عالية"
+               },
+               {
+                  "description_short":"56.3 جم / 100 جم",
+                  "grade":"e",
+                  "icon_url":"https://static.openfoodfacts.org/images/attributes/dist/nutrient-level-sugars-high.svg",
+                  "id":"low_sugars",
+                  "match":0,
+                  "name":"السكر",
+                  "panel_id":"nutrient_level_sugars",
+                  "status":"known",
+                  "title":"السكر في كمية عالية"
+               },
+               {
+                  "description_short":"10.6 جم / 100 جم",
+                  "grade":"e",
+                  "icon_url":"https://static.openfoodfacts.org/images/attributes/dist/nutrient-level-saturated-fat-high.svg",
+                  "id":"low_saturated_fat",
+                  "match":0,
+                  "name":"دهن مشبع",
+                  "panel_id":"nutrient_level_saturated-fat",
+                  "status":"known",
+                  "title":"دهن مشبع في كمية عالية"
+               }
+            ],
+            "id":"nutritional_quality",
+            "name":"الجودة الغذائية"
+         },
+         {
+            "attributes":[
+               {
+                  "debug":"7 ingredients (0 unknown)",
+                  "grade":"a",
+                  "icon_url":"https://static.openfoodfacts.org/images/attributes/dist/no-gluten.svg",
+                  "id":"allergens_no_gluten",
+                  "match":100,
+                  "name":"غلوتين",
+                  "status":"known",
+                  "title":"لا يحتوي على: غلوتين"
+               },
+               {
+                  "debug":"en:milk in allergens",
+                  "grade":"e",
+                  "icon_url":"https://static.openfoodfacts.org/images/attributes/dist/contains-milk.svg",
+                  "id":"allergens_no_milk",
+                  "match":0,
+                  "name":"حليبب",
+                  "status":"known",
+                  "title":"يحتوي على: حليبب"
+               },
+               {
+                  "debug":"en:eggs in allergens",
+                  "grade":"e",
+                  "icon_url":"https://static.openfoodfacts.org/images/attributes/dist/contains-eggs.svg",
+                  "id":"allergens_no_eggs",
+                  "match":0,
+                  "name":"بيض",
+                  "status":"known",
+                  "title":"يحتوي على: بيض"
+               },
+               {
+                  "debug":"en:nuts in allergens",
+                  "grade":"e",
+                  "icon_url":"https://static.openfoodfacts.org/images/attributes/dist/contains-nuts.svg",
+                  "id":"allergens_no_nuts",
+                  "match":0,
+                  "name":"بندقة",
+                  "status":"known",
+                  "title":"يحتوي على: بندقة"
+               },
+               {
+                  "debug":"7 ingredients (0 unknown)",
+                  "grade":"a",
+                  "icon_url":"https://static.openfoodfacts.org/images/attributes/dist/no-peanuts.svg",
+                  "id":"allergens_no_peanuts",
+                  "match":100,
+                  "name":"فول سوداني",
+                  "status":"known",
+                  "title":"لا يحتوي على: فول سوداني"
+               },
+               {
+                  "debug":"7 ingredients (0 unknown)",
+                  "grade":"a",
+                  "icon_url":"https://static.openfoodfacts.org/images/attributes/dist/no-sesame-seeds.svg",
+                  "id":"allergens_no_sesame_seeds",
+                  "match":100,
+                  "name":"سمسم",
+                  "status":"known",
+                  "title":"لا يحتوي على: سمسم"
+               },
+               {
+                  "debug":"en:soybeans in allergens",
+                  "grade":"e",
+                  "icon_url":"https://static.openfoodfacts.org/images/attributes/dist/contains-soybeans.svg",
+                  "id":"allergens_no_soybeans",
+                  "match":0,
+                  "name":"فول الصويا",
+                  "status":"known",
+                  "title":"يحتوي على: فول الصويا"
+               },
+               {
+                  "debug":"7 ingredients (0 unknown)",
+                  "grade":"a",
+                  "icon_url":"https://static.openfoodfacts.org/images/attributes/dist/no-celery.svg",
+                  "id":"allergens_no_celery",
+                  "match":100,
+                  "name":"كرفس",
+                  "status":"known",
+                  "title":"لا يحتوي على: كرفس"
+               },
+               {
+                  "debug":"7 ingredients (0 unknown)",
+                  "grade":"a",
+                  "icon_url":"https://static.openfoodfacts.org/images/attributes/dist/no-mustard.svg",
+                  "id":"allergens_no_mustard",
+                  "match":100,
+                  "name":"خردل",
+                  "status":"known",
+                  "title":"لا يحتوي على: خردل"
+               },
+               {
+                  "debug":"7 ingredients (0 unknown)",
+                  "grade":"a",
+                  "icon_url":"https://static.openfoodfacts.org/images/attributes/dist/no-lupin.svg",
+                  "id":"allergens_no_lupin",
+                  "match":100,
+                  "name":"ترمس",
+                  "status":"known",
+                  "title":"لا يحتوي على: ترمس"
+               },
+               {
+                  "debug":"7 ingredients (0 unknown)",
+                  "grade":"a",
+                  "icon_url":"https://static.openfoodfacts.org/images/attributes/dist/no-fish.svg",
+                  "id":"allergens_no_fish",
+                  "match":100,
+                  "name":"سمك",
+                  "status":"known",
+                  "title":"لا يحتوي على: سمك"
+               },
+               {
+                  "debug":"7 ingredients (0 unknown)",
+                  "grade":"a",
+                  "icon_url":"https://static.openfoodfacts.org/images/attributes/dist/no-crustaceans.svg",
+                  "id":"allergens_no_crustaceans",
+                  "match":100,
+                  "name":"قشريات",
+                  "status":"known",
+                  "title":"لا يحتوي على: قشريات"
+               },
+               {
+                  "debug":"7 ingredients (0 unknown)",
+                  "grade":"a",
+                  "icon_url":"https://static.openfoodfacts.org/images/attributes/dist/no-molluscs.svg",
+                  "id":"allergens_no_molluscs",
+                  "match":100,
+                  "name":"رخويات",
+                  "status":"known",
+                  "title":"لا يحتوي على: رخويات"
+               },
+               {
+                  "debug":"7 ingredients (0 unknown)",
+                  "grade":"a",
+                  "icon_url":"https://static.openfoodfacts.org/images/attributes/dist/no-sulphur-dioxide-and-sulphites.svg",
+                  "id":"allergens_no_sulphur_dioxide_and_sulphites",
+                  "match":100,
+                  "name":"ثاني أكسيد الكبريت والكبريتات",
+                  "status":"known",
+                  "title":"لا يحتوي على: ثاني أكسيد الكبريت والكبريتات"
+               }
+            ],
+            "id":"allergens",
+            "name":"مسببات الحساسية",
+            "warning":"هناك احتمال دائم أن تكون بيانات مسببات الحساسية مفقودة، أو ناقصة، أو غير صحيحة، أو أن تركيب المنتج قد تغير. إذا كنت تعاني من حساسية، فتأكد دائمًا من المعلومات الموجودة على عبوة المنتج."
+         },
+         {
+            "attributes":[
+               {
+                  "grade":"e",
+                  "icon_url":"https://static.openfoodfacts.org/images/attributes/dist/non-vegan.svg",
+                  "id":"vegan",
+                  "match":0,
+                  "name":"en:Vegan",
+                  "panel_id":"ingredients_analysis_en:non-vegan",
+                  "status":"known",
+                  "title":"غير النباتية"
+               },
+               {
+                  "grade":"a",
+                  "icon_url":"https://static.openfoodfacts.org/images/attributes/dist/vegetarian.svg",
+                  "id":"vegetarian",
+                  "match":100,
+                  "name":"نباتي",
+                  "panel_id":"ingredients_analysis_en:vegetarian",
+                  "status":"known",
+                  "title":"نباتي"
+               },
+               {
+                  "grade":"e",
+                  "icon_url":"https://static.openfoodfacts.org/images/attributes/dist/contains-palm-oil.svg",
+                  "id":"palm_oil_free",
+                  "match":0,
+                  "name":"خالٍ من زيت النخيل",
+                  "panel_id":"ingredients_analysis_en:palm-oil",
+                  "status":"known",
+                  "title":"زيت النخيل"
+               }
+            ],
+            "id":"ingredients_analysis",
+            "name":"المكونات",
+            "warning":"تعتمد هذه التفضيلات على فهم Open Food Facts لقائمة المكونات، وهناك دائمًا احتمال ألا تكون دقيقة أو كاملة، لذا تحقق دائمًا من المنتج بنفسك."
+         },
+         {
+            "attributes":[
+               {
+                  "grade":"e",
+                  "icon_url":"https://static.openfoodfacts.org/images/attributes/dist/nova-group-4.svg",
+                  "id":"nova",
+                  "match":0,
+                  "name":"مجموعة NOVA",
+                  "panel_id":"nova",
+                  "status":"known",
+                  "title":"أغذية فائقة التجهيز"
+               },
+               {
+                  "grade":"b",
+                  "icon_url":"https://static.openfoodfacts.org/images/attributes/dist/1-additives.svg",
+                  "id":"additives",
+                  "match":80,
+                  "name":"إضافات",
+                  "panel_id":"additives",
+                  "status":"known",
+                  "title":"1 إضافي"
+               }
+            ],
+            "id":"processing",
+            "name":"معالجة الأغذية"
+         },
+         {
+            "attributes":[
+               {
+                  "description":"",
+                  "description_short":"تأثير بيئي مرتفع جدًا",
+                  "grade":"d",
+                  "icon_url":"https://static.openfoodfacts.org/images/attributes/dist/green-score-e.svg",
+                  "id":"ecoscore",
+                  "match":23,
+                  "name":"Green-Score",
+                  "panel_id":"environmental_score",
+                  "status":"known",
+                  "title":"Green-Score E"
+               },
+               {
+                  "description":"وجود مكون أو أكثر ينطوي على خطر إزالة الغابات، مع خطر متوسط بالنظر إلى الكمية والمنشأ والشهادات.",
+                  "description_short":"خطر متوسط لإزالة الغابات",
+                  "grade":"d",
+                  "icon_url":"https://static.openfoodfacts.org/images/attributes/dist/forest-footprint-2026-white-bg-c.svg",
+                  "id":"forest_footprint",
+                  "match":33,
+                  "name":"البصمة الغابية",
+                  "panel_id":"forest_footprint",
+                  "status":"known",
+                  "title":"البصمة الغابية C"
+               }
+            ],
+            "id":"environment",
+            "name":"البيئة"
+         },
+         {
+            "attributes":[
+               {
+                  "description":"تهدف الزراعة العضوية إلى حماية البيئة والحفاظ على التنوع البيولوجي من خلال حظر أو الحد من استخدام الأسمدة الاصطناعية والمبيدات الحشرية والمواد المضافة إلى الأغذية.",
+                  "description_short":"تعمل المنتجات العضوية على تعزيز الاستدامة البيئية والتنوع البيولوجي.",
+                  "grade":"e",
+                  "icon_url":"https://static.openfoodfacts.org/images/attributes/dist/not-organic.svg",
+                  "id":"labels_organic",
+                  "match":0,
+                  "name":"الزراعة العضوية",
+                  "status":"known",
+                  "title":"ليس منتجًا عضويًا"
+               },
+               {
+                  "description":"عندما تشتري منتجات التجارة العادلة، يحصل المنتجون في البلدان النامية على سعر أعلى وأكثر عدالة، مما يساعدهم على تحسين المعايير الاجتماعية والبيئية والحفاظ عليها.",
+                  "description_short":"تساعد منتجات التجارة العادلة المنتجين في البلدان النامية.",
+                  "grade":"e",
+                  "icon_url":"https://static.openfoodfacts.org/images/attributes/dist/not-fair-trade.svg",
+                  "id":"labels_fair_trade",
+                  "match":0,
+                  "name":"معرض تجاري",
+                  "status":"known",
+                  "title":"ليس منتجا تجاريا عادلا"
+               }
+            ],
+            "id":"labels",
+            "name":"علامات"
+         }
+      ],
+      "code":"80177173",
+      "image_front_small_url":"https://images.openfoodfacts.org/images/products/000/008/017/7173/front_pl.197.200.jpg",
+      "product_display_name":"Nutella – Ferrero – 350 g",
+      "url":"https://ae.openfoodfacts.org/mountaj/80177173/nutella-ferrero"
+   }
+];
+</script>
